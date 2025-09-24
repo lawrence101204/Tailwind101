@@ -9,26 +9,69 @@
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body>
-    <section class="flex items-center justify-center min-h-screen bg-gray-100">
+  <section class="flex items-center justify-center min-h-screen 
+                 bg-red-300        <!-- mobile -->
+                 md:bg-blue-300    <!-- tablet -->
+                 lg:bg-green-300   <!-- small desktop -->
+                 xl:bg-purple-300  <!-- medium desktop -->
+                 2xl:bg-yellow-300 <!-- large desktop -->
+                 ">
 
- <div class="bg-gray-400 shadow-lg rounded-lg p-8 max-w-md text-left">
-    <h1 class="text-3xl font-bold text-gray-700 tracking-wide mb-2">
-      Villalobos Lawrence C. 
-    </h1>
-    
-     <img src="DJ.jpg" alt="Profile Picture">
+    <div class="flex flex-col lg:flex-row items-center lg:items-start gap-6 
+                shadow-lg rounded-lg p-6 md:p-8 lg:p-10 xl:p-12 
+                max-w-md lg:max-w-4xl w-full
+                bg-white md:bg-gray-200 lg:bg-gray-400 xl:bg-gray-600 2xl:bg-gray-800
+                transform transition duration-300 ease-in-out
+                hover:scale-105 hover:shadow-2xl hover:shadow-yellow-400/40">
+      
+      <!-- Profile Picture -->
+      <img src="DJ.jpg" alt="Profile Picture" 
+           class="w-28 h-28 md:w-32 md:h-32 lg:w-48 lg:h-48 xl:w-56 xl:h-56 
+                  rounded-full shadow-md object-cover
+                  transform transition duration-300 ease-in-out
+                  hover:scale-110">
 
-    <h3 class="text-lg italic text-gray-600 mb-4">
-      Lives in Calaca City, Batangas
-    </h3>
-    
-   <p class="text-gray-900 font-semibold"></p>
-      BS Information Technology Student at Batangas State University - Balayan Campus, and my hobbies are playing games, watching anime, and coding.
-      In the future, I want to be a full stack developer.
-    </p>
-  </div>
+      <!-- Text Content -->
+      <div class="text-center lg:text-left">
+        <!-- Name -->
+        <h1 class="text-2xl md:text-3xl lg:text-4xl xl:text-5xl 
+                   font-bold tracking-wide mb-4
+                   text-gray-800 md:text-blue-900 lg:text-green-900 xl:text-yellow-200 2xl:text-white">
+          Villalobos Lawrence C.
+        </h1>
 
-</section> 
+        <!-- Location -->
+        <h3 class="text-base md:text-lg lg:text-xl italic mb-4
+                   text-gray-600 md:text-gray-700 lg:text-gray-800 xl:text-white 2xl:text-gray-300">
+          Lives in Calaca City, Batangas
+        </h3>
+
+        <!-- About -->
+        <p class="text-sm md:text-base lg:text-lg xl:text-xl 
+                  text-gray-900 xl:text-gray-200 2xl:text-gray-300
+                  font-semibold mb-6 leading-relaxed">
+          BS Information Technology Student at Batangas State University - Balayan Campus, 
+          and my hobbies are playing games, watching anime, and coding. 
+          In the future, I want to be a full stack developer.
+        </p>
+
+        <!-- Contact Section -->
+        <div>
+          <h2 class="text-xl md:text-2xl lg:text-3xl font-bold mb-3
+                     text-gray-700 md:text-blue-800 lg:text-green-800 xl:text-yellow-200 2xl:text-white">
+            Contact Me
+          </h2>
+          <ul class="list-disc list-inside text-left
+                     text-gray-900 md:text-blue-900 lg:text-green-900 xl:text-white 2xl:text-gray-200
+                     text-sm md:text-base lg:text-lg">
+            <li>Email: villaloboslawrence@example.com</li>
+            <li>Phone: 09919123456</li>
+            <li>Facebook: facebook.com/villaloboslawrence</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </section>
 </body>
-
 </html>
