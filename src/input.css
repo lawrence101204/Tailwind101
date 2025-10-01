@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+@layer components {
+  .grid-child {
+    @apply p-4 bg-gray-200 lg:bg-gray-300 xl:bg-gray-500 
+           rounded-lg shadow flex flex-col items-center text-center;
+    }
+
+  
+    }
+
+
